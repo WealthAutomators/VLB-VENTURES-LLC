@@ -7,7 +7,7 @@ export const testimonials: Testimonial[] = [
     rating: 5,
     text: "I've had the CloudSilence ANC Headphones for about a month and use it on my commute. Highlights for me: adaptive ANC and 40-hour battery. Exactly as described.",
     image: "/products/noise-cancelling-headphones-1.jpg",
-    location: "Morristown, NJ",
+    location: "Austin, TX",
   },
   {
     id: "2",
