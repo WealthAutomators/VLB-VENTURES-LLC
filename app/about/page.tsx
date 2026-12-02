@@ -31,7 +31,7 @@ export default function AboutPage() {
               lifestyle pieces — we select products that balance style, function, and lasting quality.
             </p>
             <p className="mt-4">
-              Based in Morristown, New Jersey, we partner with trusted suppliers to offer premium
+              We partner with trusted suppliers to offer premium
               products without compromise. Every piece in our catalog is chosen with intention, and
               our team is dedicated to making your shopping experience confident, polished, and
               practical from browsing to checkout.

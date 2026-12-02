@@ -4,13 +4,6 @@ export const company = {
   description:
     "VLB VENTURES LLC is a modern luxury marketplace curating quality electronics, home essentials, beauty, fashion, and lifestyle products designed for thoughtful everyday living.",
   email: "vlbventuresllc@gmail.com",
-  address: {
-    street: "405 PITNEY PL",
-    city: "MORRISTOWN",
-    state: "NJ",
-    zip: "07960",
-    country: "United States",
-  },
   social: {
     facebook: "https://facebook.com/vlbventuresllc",
     twitter: "https://twitter.com/vlbventuresllc",
