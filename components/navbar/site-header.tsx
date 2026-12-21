@@ -48,7 +48,7 @@ export function SiteHeader() {
     <>
       <header
         className={cn(
-          "fixed inset-x-0 top-0 z-50 transition-all duration-300",
+          "fixed inset-x-0 top-[var(--maintenance-banner-h,0px)] z-50 transition-all duration-300",
           elevated
             ? "border-b border-border bg-white/95 shadow-sm backdrop-blur-md"
             : "border-b border-transparent bg-transparent"
